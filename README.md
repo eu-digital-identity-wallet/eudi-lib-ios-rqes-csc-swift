@@ -8,7 +8,6 @@ the [EUDI Wallet Reference Implementation project description](https://github.co
 ## Table of contents
 
 * [Overview](#overview)
-* [Disclaimer](#disclaimer)
 * [Use cases supported](#use-cases-supported)
    1. [Getting Started (UPDATED 26/11/2024)](#getting-started-updated-26112024)
 * [Configuration options](#configuration-options)
@@ -198,23 +197,6 @@ Library ->> Library: embed digital signature to document
 Library ->> Caller: return signed document
 deactivate Library
 ```
-
-## Disclaimer
-
-The released software is an initial development release version:
--  The initial development release is an early endeavor reflecting the efforts of a short timeboxed period, and by no means can be considered as the final product.
--  The initial development release may be changed substantially over time, might introduce new features but also may change or remove existing ones, potentially breaking compatibility with your existing code.
--  The initial development release is limited in functional scope.
--  The initial development release may contain errors or design flaws and other problems that could cause system or other failures and data loss.
--  The initial development release has reduced security, privacy, availability, and reliability standards relative to future releases. This could make the software slower, less reliable, or more vulnerable to attacks than mature software.
--  The initial development release is not yet comprehensively documented.
--  Users of the software must perform sufficient engineering and additional testing in order to properly evaluate their application and determine whether any of the open-sourced components is suitable for use in that application.
--  We strongly recommend to not put this version of the software into production use.
--  Only the latest version of the software will be supported
-
-
-
-
 
 
 # Use cases supported
