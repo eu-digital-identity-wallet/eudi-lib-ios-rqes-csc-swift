@@ -33,6 +33,8 @@ final class PoDoFoIntegrationTests: XCTestCase {
             for: .documentDirectory,
             in: .userDomainMask
         ).first!
+        // Fresh simulators (e.g. on CI) don't have a Documents directory yet
+        try FileManager.default.createDirectory(at: docsDir, withIntermediateDirectories: true)
 
         let inputCopyURL  = docsDir.appendingPathComponent("input.pdf")
         let outputURL     = docsDir.appendingPathComponent("signed-output.pdf")

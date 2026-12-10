@@ -21,9 +21,12 @@ final class FileUtilsTests: XCTestCase {
     
     private var tempFiles: [URL] = []
     
-    override func setUp() {
-        super.setUp()
+    override func setUpWithError() throws {
+        try super.setUpWithError()
         tempFiles = []
+        // Fresh simulators (e.g. on CI) don't have a Documents directory yet
+        let documentsURL = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask).first!
+        try FileManager.default.createDirectory(at: documentsURL, withIntermediateDirectories: true)
     }
     
     override func tearDown() {
