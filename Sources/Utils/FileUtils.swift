@@ -43,6 +43,7 @@ public struct FileUtils {
             let fileURL = documentsURL.appendingPathComponent(fileNameWithExtension)
             
             do {
+                try FileManager.default.createDirectory(at: documentsURL, withIntermediateDirectories: true)
                 try data.write(to: fileURL)
                 print("File saved at: \(fileURL.path)")
                 return fileURL
